@@ -1,0 +1,23 @@
+# Predictive Customer Churn Analysis
+
+This project uses Machine Learning to predict customer churn and identify customers who are likely to leave a service.
+
+**Tools & Technologies:**
+- Python
+- Pandas and NumPy
+- Scikit-learn
+- Logistic Regression
+- Random Forest
+- Matplotlib
+
+**Work Completed:**
+- Data Cleaning and Preprocessing
+- One-Hot Encoding
+- MinMax Scaling
+- 80/20 Train-Test Split
+- Model Training and Evaluation
+- Precision, Recall, F1-Score and ROC-AUC
+- ROC Curve Visualization
+- Customer Churn Risk Score Prediction
+
+**Objective:** To help businesses identify high-risk customers and improve customer retention strategies.
